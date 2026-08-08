@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acer India - Broken Trust & Manufacturing Defects Experience</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <style>
+        body {
+            background-color: #0b0f19;
+            color: #f3f4f6;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+        #canvas-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="selection:bg-red-500 selection:text-white">
+
+    <!-- Three.js Background Container -->
+    <div id="canvas-container"></div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-[#0b0f19]/80 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold tracking-wider text-red-500 flex items-center gap-2">
+                <span>⚠️</span> ACER CONSUMER GRIEVANCE
+            </h1>
+            <span class="text-xs uppercase tracking-widest px-3 py-1 bg-red-950 text-red-400 border border-red-800 rounded-full">Unresolved Case</span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative max-w-5xl mx-auto px-6 pt-20 pb-16 text-center">
+        <h2 id="hero-title" class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 opacity-0">
+            How <span class="text-red-500">Acer India</span> & <span class="text-gray-400">Croma</span> Broke My Trust.
+        </h2>
+        <p id="hero-subtitle" class="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto opacity-0">
+            A documented chronicle of structural manufacturing defects, unprofessional authorized service centers, arrogant management, and unjustified repair extortion.
+        </p>
+    </section>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto px-6 pb-24 space-y-12">
+
+        <!-- Timeline / Narrative Card 1: Purchase & Defect -->
+        <div class="bg-gray-900/60 border border-gray-800 p-8 rounded-2xl backdrop-blur-sm shadow-xl">
+            <div class="flex items-center gap-4 mb-4">
+                <span class="text-3xl">📦</span>
+                <div>
+                    <h3 class="text-xl font-bold text-gray-200">The Root Cause: Missing Screws & Structural Flaws</h3>
+                    <span class="text-sm text-red-400">1.9 Years Ago / Factory Defect</span>
+                </div>
+            </div>
+            <p class="text-gray-300 leading-relaxed mb-4">
+                I purchased an Acer laptop expecting premium quality. Right out of the box, I noticed the laptop lacked screws on the back panel—a severe manufacturing oversight. When I confronted the Croma store manager where I bought it, not only did he behave rudely and dismissively, but upon inspecting the exact same model on their display shelf, <strong class="text-white">even the display unit lacked back panel screws!</strong>
+            </p>
+            <blockquote class="border-l-4 border-red-500 pl-4 italic text-gray-400 text-sm">
+                "Because of the missing screws at the back, every time the laptop was opened, direct pressure was forced onto the front panel. This caused the front chassis to crack over time and eventually ruined the DC charging pin interface."
+            </blockquote>
+        </div>
+
+        <!-- Timeline Card 2: Service Center Horror -->
+        <div class="bg-gray-900/60 border border-gray-800 p-8 rounded-2xl backdrop-blur-sm shadow-xl">
+            <div class="flex items-center gap-4 mb-4">
+                <span class="text-3xl">🏢</span>
+                <div>
+                    <h3 class="text-xl font-bold text-gray-200">Unprofessional Service: VCL Technology, Janakpuri</h3>
+                    <span class="text-sm text-red-400">Authorized Acer Service Center Experience</span>
+                </div>
+            </div>
+            <p class="text-gray-300 leading-relaxed mb-4">
+                Seeking a resolution, I visited the authorized Acer service center (**VCL Technology in Janakpuri**). What I witnessed was appalling:
+            </p>
+            <ul class="list-disc list-inside text-gray-300 space-y-2 mb-4">
+                <li>Complete lack of professionalism in handling high-end customer electronics.</li>
+                <li>I saw multiple expensive laptops stacked carelessly on top of one another (up to 4 laptops piled high).</li>
+                <li>The center was handling multiple unrelated brands simultaneously (acting as a multi-brand hub for Noise, Boat, Asus, etc.), completely undermining dedicated quality control for Acer.</li>
+            </ul>
+        </div>
+
+        <!-- Timeline Card 3: Extortion & Customer Support Wall -->
+        <div class="bg-gray-900/60 border border-gray-800 p-8 rounded-2xl backdrop-blur-sm shadow-xl">
+            <div class="flex items-center gap-4 mb-4">
+                <span class="text-3xl">💸</span>
+                <div>
+                    <h3 class="text-xl font-bold text-gray-200">65% MRP Extortion & Endless Excuses</h3>
+                    <span class="text-sm text-red-400">Acer Global & India Support</span>
+                </div>
+            </div>
+            <p class="text-gray-300 leading-relaxed mb-4">
+                When I escalated the charging failure and structural damage to Acer Customer Support, their response was shocking. They demanded that I pay <strong class="text-red-400">65% of the laptop's total MRP</strong> just to replace the motherboard due to a charging failure triggered by *their* structural manufacturing defect.
+            </p>
+            <p class="text-gray-300 leading-relaxed">
+                Despite raising multiple complaints with Acer Global and Acer India, I was met with scripted excuses every single time. Having already spent an additional ₹10,000–12,000 trying to manage this flawed machine, my trust is entirely broken. Whispers from others in the market suggesting they deal in refurbished units under the guise of new laptops suddenly started making complete sense.
+            </p>
+        </div>
+
+        <!-- Call to Action / Demand Box -->
+        <div class="bg-gradient-to-r from-red-950/40 to-gray-900 border border-red-800/60 p-8 rounded-2xl text-center">
+            <h3 class="text-2xl font-bold text-white mb-3">My Clear Demand to Acer Team</h3>
+            <p class="text-gray-300 max-w-2xl mx-auto mb-6">
+                I want complete compensation for all the damages, financial strain, and harassment I had to bear solely because of a factory-level manufacturing defect. 
+            </p>
+            <div class="inline-block bg-red-600 text-white font-semibold px-8 py-3 rounded-xl shadow-lg hover:bg-red-700 transition-colors">
+                Accountability Required.
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-8 text-center text-xs text-gray-500">
+        <p>Documented Consumer Experience Website. Built to highlight accountability in tech manufacturing and support.</p>
+    </footer>
+
+    <!-- JavaScript for GSAP Animations & Three.js Background -->
+    <script>
+        // --- GSAP Animations ---
+        window.addEventListener('DOMContentLoaded', () => {
+            gsap.to("#hero-title", { opacity: 1, y: 0, duration: 1, ease: "power3.out", y: 20, delay: 0.2 });
+            // Fixing initial transform setup for clean fade in
+            gsap.fromTo("#hero-title", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: "power3.out" });
+            gsap.fromTo("#hero-subtitle", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: "power3.out", delay: 0.4 });
+        });
+
+        // --- Three.js Interactive Particle Background ---
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+        const renderer = new THREE.WebGLRenderer({ alpha: true });
+        
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        document.getElementById('canvas-container').appendChild(renderer.domElement);
+
+        // Create abstract floating particles (representing structural breakdown / digital debris)
+        const geometry = new THREE.BufferGeometry();
+        const count = 700;
+        const positions = new Float32Array(count * 3);
+
+        for(let i = 0; i < count * 3; i++) {
+            positions[i] = (Math.random() - 0.5) * 15;
+        }
+
+        geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+
+        const material = new THREE.PointsMaterial({
+            size: 0.03,
+            color: 0xef4444, // Red accent matching theme
+            transparent: true,
+            opacity: 0.7
+        });
+
+        const particles = new THREE.Points(geometry, material);
+        scene.add(particles);
+
+        camera.position.z = 5;
+
+        // Mouse movement interaction
+        let mouseX = 0;
+        let mouseY = 0;
+
+        window.addEventListener('mousemove', (event) => {
+            mouseX = (event.clientX / window.innerWidth) - 0.5;
+            mouseY = (event.clientY / window.innerHeight) - 0.5;
+        });
+
+        // Animation loop
+        const animate = () => {
+            requestAnimationFrame(animate);
+
+            particles.rotation.x += 0.001 + (mouseY * 0.05);
+            particles.rotation.y += 0.0015 + (mouseX * 0.05);
+
+            renderer.render(scene, camera);
+        };
+
+        animate();
+
+        // Responsive resize handling
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+    </script>
+</body>
+</html>
